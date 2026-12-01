@@ -595,6 +595,12 @@ footer p.bas,footer p.bas span{font-size:13.5px!important;color:#C9D1E2!importan
 .offre2 figcaption{padding:12px 16px 14px;font-family:var(--titre);font-weight:700;color:#0F1E3D}
 .prixbadge{display:inline-block;margin:6px 0 4px;padding:8px 16px;border-radius:10px;background:linear-gradient(180deg,#F6D37A,#E8B637 55%,#C99A35);color:#0F1E3D;font-family:var(--titre);font-weight:800;font-size:20px;box-shadow:0 4px 12px rgba(15,30,61,.18)}
 .prixbadge small{font-weight:700;font-size:14px;margin-left:6px}
+.galerie{display:grid;align-items:start;gap:16px;margin:16px 0 8px;grid-template-columns:1fr}
+@media(min-width:760px){.galerie{grid-template-columns:1fr 1fr;max-width:860px}}
+.galerie.g4{grid-template-columns:1fr 1fr}
+@media(min-width:760px){.galerie.g4{grid-template-columns:repeat(4,1fr);max-width:none}}
+.galerie figure{min-width:0;margin:0;background:#fff;border:1px solid rgba(169,128,31,.35);border-radius:12px;overflow:hidden;box-shadow:0 8px 22px rgba(15,30,61,.10)}
+.galerie img{display:block;width:100%;max-width:100%;height:auto}
 </style>
 <script src="/cookies.js" defer></script>
 </head>
@@ -624,6 +630,7 @@ footer p.bas,footer p.bas span{font-size:13.5px!important;color:#C9D1E2!importan
     <h2>Serrure connectée</h2>
     <p class="chapeau">Une entrée plus simple, plus sûre, au quotidien. La serrure connectée se fixe côté intérieur, sur votre serrure actuelle, avec un cylindre adapté : de l'extérieur, votre porte ne change pas.</p>
     <span class="prixbadge">À partir de 449 €<small>installation comprise</small></span>
+    <div class="galerie"><figure><img src="img/serrure-connectee-cylindre.webp" width="900" height="1156" loading="lazy" decoding="async" alt="Serrure connectée montée sur un cylindre de sécurité, avec sa clé"></figure><figure><img src="img/serrure-connectee-ouvertures.webp" width="900" height="893" loading="lazy" decoding="async" alt="Les façons de déverrouiller la porte avec une serrure connectée : application, assistant vocal, code PIN, empreinte digitale, montre connectée, clés traditionnelles"></figure></div>
     <ul class="garde"><li><b>Application mobile</b><span>Ouvrez et fermez à distance depuis votre smartphone, et voyez qui est entré et à quelle heure.</span></li><li><b>Assistant vocal</b><span>Compatible avec les assistants vocaux pour verrouiller ou vérifier la porte à la voix.</span></li><li><b>Code PIN</b><span>Un accès simple et sécurisé avec un clavier à code, pratique pour la famille ou une aide à domicile.</span></li><li><b>Empreinte digitale</b><span>Ouverture rapide avec le doigt, sans rien avoir à sortir de la poche.</span></li><li><b>Montre connectée</b><span>Votre montre fait aussi office de clé.</span></li><li><b>Clé traditionnelle</b><span>La clé reste toujours utilisable : une solution de secours disponible en toute circonstance.</span></li></ul>
   </div>
 </section>
@@ -633,20 +640,11 @@ footer p.bas,footer p.bas span{font-size:13.5px!important;color:#C9D1E2!importan
     <h2>Judas connecté</h2>
     <p class="chapeau">Soyez toujours présent, même quand vous n'êtes pas là. Le judas connecté remplace votre judas actuel : un écran tactile à l'intérieur, et votre porte d'entrée visible depuis votre smartphone.</p>
     <span class="prixbadge">À partir de 189 €<small>installation comprise</small></span>
+    <div class="galerie g4"><figure><img src="img/judas-connecte-ecran-camera.webp" width="900" height="1015" loading="lazy" decoding="async" alt="Judas connecté : écran intérieur et caméra extérieure avec sonnette"></figure><figure><img src="img/judas-connecte-ecran-tactile.webp" width="900" height="893" loading="lazy" decoding="async" alt="Écran tactile du judas connecté et appel vidéo reçu sur le smartphone"></figure><figure><img src="img/judas-connecte-porte.webp" width="900" height="901" loading="lazy" decoding="async" alt="Judas connecté posé sur une porte d'entrée"></figure><figure><img src="img/judas-connecte-detection.webp" width="900" height="901" loading="lazy" decoding="async" alt="Détection des mouvements à 110° et alerte sur le smartphone à l'arrivée d'un livreur"></figure></div>
     <ul class="garde"><li><b>Caméra grand angle</b><span>Image claire et nette du palier, angle de 110°, détection des mouvements.</span></li><li><b>Sonnette avec alerte</b><span>Quelqu'un sonne : vous recevez une alerte sur votre smartphone, où que vous soyez.</span></li><li><b>Microphone</b><span>Échangez en direct avec la personne derrière la porte, sans ouvrir.</span></li><li><b>Enregistrement</b><span>Gardez un historique des visites et des passages devant votre porte.</span></li><li><b>Écran tactile</b><span>Utilisation simple au quotidien, pour toute la famille.</span></li><li><b>Colis et livraisons</b><span>Voyez le livreur à distance pour mieux réceptionner vos colis.</span></li></ul>
   </div>
 </section>
 
-
-<section id="offres">
-  <div class="dedans">
-    <h2>Mes offres</h2>
-    <div class="offre2">
-      <figure><img src="img/flyer-serrure-connectee.webp" width="794" height="1123" loading="lazy" decoding="async" alt="Flyer A.C.S.D serrure connectée : à partir de 449 € installation comprise, ouverture par application, assistant vocal, code PIN, empreinte digitale, montre connectée ou clé"><figcaption>Serrure connectée · à partir de 449 €</figcaption></figure>
-      <figure><img src="img/flyer-judas-connecte.webp" width="794" height="1124" loading="lazy" decoding="async" alt="Flyer A.C.S.D judas connecté : à partir de 189 € installation comprise, caméra, microphone, enregistrement, sonnette et écran tactile"><figcaption>Judas connecté · à partir de 189 €</figcaption></figure>
-    </div>
-  </div>
-</section>
 
 <section id="securite" class="alt">
   <div class="dedans">
