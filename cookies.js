@@ -1,4 +1,4 @@
-/* A.C.S.D — choix des cookies (règles CNIL) et balise Google G-QH8DDCKHYG (Google Analytics, reliée à Google Ads).
+/* La Clé d’Orfèvre — choix des cookies (règles CNIL) et balise Google G-QH8DDCKHYG (Google Analytics, reliée à Google Ads).
    Mode Consentement « de base » : rien n'est chargé chez Google tant que le visiteur n'a pas accepté.
    Choix (accord ou refus) gardé 6 mois dans le navigateur, puis redemandé. Lien « Gérer les cookies » en bas de chaque page.
    Une fois accepté, chaque appui sur Appeler, SMS, WhatsApp ou l'envoi du devis est compté (événement « contact »). */
@@ -110,7 +110,7 @@
   var HTML =
     '<div class="ck-in">' +
       '<p class="ck-t">Cookies</p>' +
-      '<p class="ck-p">Avec votre accord, A.C.S.D utilise des cookies de Google (Analytics et Ads) pour compter les visites du site et savoir si ses annonces amènent des appels ou des messages. Pas de publicité ciblée. Choix gardé 6' + N + 'mois, modifiable à tout moment via «' + N + 'Gérer les cookies' + N + '» en bas de page.</p>' +
+      '<p class="ck-p">Avec votre accord, La Clé d’Orfèvre utilise des cookies de Google (Analytics et Ads) pour compter les visites du site et savoir si ses annonces amènent des appels ou des messages. Pas de publicité ciblée. Choix gardé 6' + N + 'mois, modifiable à tout moment via «' + N + 'Gérer les cookies' + N + '» en bas de page.</p>' +
       '<div class="ck-det" hidden>' +
         '<label class="ck-l"><input type="checkbox" id="ck-stats"><span><b>Statistiques de visite</b> (Google Analytics)' + N + ': visiteurs, pages vues, provenance des visites. Cookies _ga, 13' + N + 'mois.</span></label>' +
         '<label class="ck-l"><input type="checkbox" id="ck-pub"><span><b>Mesure des annonces</b> (Google Ads)' + N + ': savoir si une visite venue d\'une annonce Google se termine par un appel, un SMS, un WhatsApp ou un devis. Cookies _gcl, 90' + N + 'jours.</span></label>' +
