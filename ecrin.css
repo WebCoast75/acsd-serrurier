@@ -30,7 +30,7 @@ header{background:var(--e-fond2)!important;border-bottom:1px solid var(--or-fonc
 
 /* titres de section avec filet et fleur de lys */
 section h2{text-align:center}
-section h2::after{content:"";display:block;width:120px;height:14px;margin:12px auto 0;background:url(/img/fleur.png) center/12px 14px no-repeat,linear-gradient(#C9973F,#C9973F) left center/48px 1px no-repeat,linear-gradient(#C9973F,#C9973F) right center/48px 1px no-repeat}
+section h2::after{content:"";display:block;width:120px;height:14px;margin:12px auto 0;background:url(img/fleur.png) center/12px 14px no-repeat,linear-gradient(#C9973F,#C9973F) left center/48px 1px no-repeat,linear-gradient(#C9973F,#C9973F) right center/48px 1px no-repeat}
 section .chapeau{text-align:center;margin-left:auto!important;margin-right:auto!important}
 .texte h2,.texte h3{text-align:left}.texte h2::after{margin-left:0}
 .filet{background:linear-gradient(90deg,var(--or-clair),var(--or-fonce))!important}
