@@ -1,0 +1,145 @@
+/* ===== Thème « L'Écrin » : bleu nuit et or (La Clé d'Orfèvre) ===== */
+:root{--navy:#081733;--navy-2:#06122A;--creme:#F3EEE3;--brume:#C9C0AE;--or:#E2B15B;--or-clair:#F1CF86;--or-fonce:#C9973F;
+  --titre:'Cormorant Garamond',Georgia,serif;--e-fond:#081733;--e-fond2:#06122A;--e-or:#E2B15B;--e-filet:rgba(226,177,91,.55);--e-texte:#F3EEE3;--e-doux:#D9D2C3}
+html,body{background:var(--e-fond)!important;color:var(--e-texte)!important;color-scheme:dark}
+main,section,.hero,footer{background:var(--e-fond)!important;color:var(--e-texte)}
+section.alt{background:var(--e-fond2)!important;border-color:rgba(226,177,91,.25)!important}
+h1,h2,h3,h4,.pagetitre{font-family:'Cormorant Garamond',Georgia,serif!important;color:var(--e-or)!important;font-variant-numeric:lining-nums}
+h2{font-weight:700;line-height:1.08}
+p,li,dd,td,th,span,small,label{color:inherit}
+.chapeau,.sous,.texte p,.lieu{color:var(--e-doux)!important}
+.texte p{color:var(--e-texte)!important}
+a{color:inherit}
+.btn,.appel,.appel-wa,.fixe a,.onglets-nav a,.onglets button,.devis label,.prix-liste,.coord,.marque:not(.nom){font-family:Karla,system-ui,sans-serif!important}
+.marque{color:var(--e-texte)}
+.fe{margin-right:.075em}
+
+/* bandeau du haut */
+header{background:var(--e-fond2)!important;border-bottom:1px solid var(--or-fonce)!important;backdrop-filter:none!important}
+.barre .nom{font-family:'Cormorant Garamond',Georgia,serif!important;color:var(--e-or)!important;font-size:26px!important}
+.appel{background:var(--e-or)!important;color:#081733!important;border-radius:999px!important}
+.appel-wa{border-radius:999px!important}
+
+/* onglets : boutons à fond doré, même lettrage */
+.onglets-nav{background:var(--e-fond2)!important;border-bottom:1px solid rgba(226,177,91,.45)!important}
+.onglets-nav ul{justify-content:center!important;gap:6px!important;padding:10px 12px!important}
+.onglets-nav a{background:linear-gradient(180deg,#F1CF86,#D9A148)!important;color:#081733!important;border:1px solid #C9973F!important;text-transform:uppercase;font-weight:800!important;letter-spacing:.05em!important;border-radius:0!important}
+.onglets-nav a:hover{background:linear-gradient(180deg,#F6DCA0,#E2B15B)!important}
+.onglets-nav a[aria-current=page]{background:var(--e-fond)!important;color:var(--e-or)!important;border-color:var(--e-or)!important}
+@media(max-width:759px){.onglets-nav ul{gap:6px!important;padding:8px 8px!important}.onglets-nav li,.onglets-nav li:last-child{flex:0 0 auto!important}.onglets-nav a,.onglets-nav li:last-child a{min-height:40px!important;padding:6px 10px!important;font-size:12.5px!important;white-space:nowrap!important}}
+
+/* titres de section avec filet et fleur de lys */
+section h2{text-align:center}
+section h2::after{content:"";display:block;width:120px;height:14px;margin:12px auto 0;background:url(/img/fleur.png) center/12px 14px no-repeat,linear-gradient(#C9973F,#C9973F) left center/48px 1px no-repeat,linear-gradient(#C9973F,#C9973F) right center/48px 1px no-repeat}
+section .chapeau{text-align:center;margin-left:auto!important;margin-right:auto!important}
+.texte h2,.texte h3{text-align:left}.texte h2::after{margin-left:0}
+.filet{background:linear-gradient(90deg,var(--or-clair),var(--or-fonce))!important}
+
+/* blocs et cartes : double filet doré */
+.etapes li,.garde li,.prix-liste article,.encadre,.note:not(.devis .note),.estim,.resultat,.metier,.colonne,.urgence-appel,.bref,.fiche,.realis figure,.materiel figure,.galerie figure,.coord a{
+  background:transparent!important;border:1px solid var(--e-filet)!important;outline:1px solid rgba(226,177,91,.22);outline-offset:-6px;border-radius:0!important;box-shadow:none!important;color:var(--e-texte)!important}
+.prix-liste article{border-left:1px solid var(--e-filet)!important}
+.etapes li b,.garde li b,.metier b,.colonne b,.prix-liste h3,.realis b,.fiche b{color:var(--e-or)!important;font-family:'Cormorant Garamond',Georgia,serif!important;font-size:1.3em;font-weight:700}
+.prix-liste h3 span,.etapes li span,.garde li span,.realis figcaption span{color:var(--e-doux)!important;font-family:Karla,system-ui,sans-serif!important}
+.prix-liste .p{color:#fff!important}
+.prix-liste .p i{color:var(--e-doux)!important}
+.prix-liste .p.devis{background:var(--e-or)!important;color:#081733!important}
+.etapes li::before,.garde li::before{color:#081733!important;background:var(--e-or)!important}
+.metier li::before,.colonne li::before{background:var(--e-or)!important}
+.bref dt{color:var(--e-or)!important}.bref dd{color:var(--e-texte)!important}
+.coord a{text-align:center}.coord .quoi,.coord span{color:var(--brume)!important}.coord strong{color:#fff!important}
+table{color:var(--e-texte)}th{color:var(--e-or)!important}td,th{border-color:rgba(226,177,91,.3)!important}
+tr.ajout td{background:rgba(226,177,91,.1)!important;color:var(--e-or)!important}
+
+/* boutons */
+.btn{border-radius:999px!important}
+.btn.or,.fixe a:first-child,.urgence-appel .acts .ap{background:linear-gradient(180deg,#F1CF86,#D9A148)!important;color:#081733!important;border:0!important}
+.btn.creux{background:transparent!important;border:1px solid var(--e-or)!important;color:var(--e-or)!important}
+.btn.creux:hover{background:rgba(226,177,91,.12)!important}
+.suite h3{color:var(--e-texte)!important;text-align:center}
+.suite .actions,.contact .actions{justify-content:center}
+
+/* liens de villes et zones */
+.villes-liens a{background:transparent!important;border:1px solid rgba(226,177,91,.4)!important;border-radius:0!important;color:var(--e-texte)!important}
+.zones span{background:transparent!important;border:1px solid rgba(226,177,91,.4)!important;border-radius:0!important;color:var(--brume)!important}
+.villes-liens,.zones{justify-content:center}
+
+/* estimateur, formulaires, onglets d'urgence */
+.choix label{background:var(--e-fond2)!important;border:1px solid rgba(226,177,91,.45)!important;border-radius:0!important;color:#fff!important}
+.choix label:has(input:checked){background:var(--e-or)!important;border-color:var(--e-or)!important}
+.estim .moment,.estim .moment label,.moment{background:var(--e-fond2)!important;border-radius:0!important}
+.moment select,.devis input,.devis select,.devis textarea{background:var(--e-fond2)!important;color:#fff!important;border:1px solid rgba(226,177,91,.55)!important;border-radius:0!important}
+.devis{background:transparent!important;border:1px solid var(--e-filet)!important;outline:1px solid rgba(226,177,91,.22);outline-offset:-6px;border-radius:0!important;box-shadow:none!important}
+.devis label{color:var(--e-texte)!important}
+.onglets button{background:transparent!important;border:1px solid rgba(226,177,91,.5)!important;color:var(--e-or)!important;border-radius:0!important}
+.onglets button[aria-selected=true]{background:var(--e-or)!important;color:#081733!important}
+
+/* avis Google */
+.avis-g{border:2px solid var(--e-or)!important}
+
+/* pied de page */
+footer{background:#040D20!important;border-top:1px solid var(--or-fonce)!important;color:var(--brume)!important}
+footer h4{color:var(--e-or)!important;font-size:22px!important}
+footer p{color:var(--brume)!important}
+.suivre{background:transparent!important;border:1px solid rgba(226,177,91,.4)!important;border-radius:0!important}
+.suivre span{color:var(--e-texte)!important}
+.fixe{background:var(--e-fond2)!important;border-top:1px solid var(--or-fonce)!important}
+.fixe a:nth-child(2){color:var(--e-or)!important}
+
+/* bandeau des 3 engagements (accueil) */
+.bandeau{background:var(--e-or)!important;border:0!important}
+.bandeau li{background:transparent!important;color:#081733!important;border-color:rgba(8,23,51,.25)!important}
+.bandeau li b{color:#081733!important;font-family:'Cormorant Garamond',Georgia,serif!important;font-size:1.4em}
+.bandeau li span{color:#081733!important}
+
+/* accueil : haut de page L'Écrin */
+.hero.ecrin{padding:0!important;text-align:left;border:0!important;background:radial-gradient(70% 90% at 75% 40%,#12305F 0%,#081733 70%)!important}
+.hero.ecrin::before,.hero.ecrin::after{display:none!important}
+.hero.ecrin .in{max-width:1180px;margin:0 auto;padding:60px 20px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.hero.ecrin .art{order:2;position:relative;display:grid;place-items:center}.hero.ecrin .art img{width:min(100%,440px);height:auto}
+.hero.ecrin .art::before{content:"";position:absolute;width:min(112%,520px);aspect-ratio:1;border:1px solid rgba(226,177,91,.35);border-radius:50%}
+.hero.ecrin h1{margin:0;font-size:clamp(44px,6vw,72px)!important;line-height:1!important;letter-spacing:0!important;text-align:left}
+.hero.ecrin h1 .a2{display:block;font-family:Karla,sans-serif;font-size:15px;letter-spacing:.24em;text-transform:uppercase;color:var(--e-texte);margin-top:14px;font-weight:800}
+.hero.ecrin h1 .v{display:block;font-style:italic;font-weight:600;font-size:26px;color:var(--e-texte);margin-top:4px}
+.hero.ecrin h1 .m{display:block;font-family:Karla,sans-serif;font-size:13px;letter-spacing:.14em;color:var(--brume);margin-top:10px;font-weight:700}
+.hero.ecrin .devise{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:28px;color:var(--e-or);margin:20px 0 24px;border-top:1px solid rgba(226,177,91,.5);padding-top:16px}
+.hero.ecrin .zl,.hero.ecrin .acc{margin:0;font-size:13px;font-weight:800;letter-spacing:.12em;color:var(--brume)}.hero.ecrin .acc{color:var(--e-or);margin-top:6px}
+.hero.ecrin .num{display:block;font-family:Karla,sans-serif;font-weight:800;font-size:clamp(40px,6vw,62px);color:#fff;text-decoration:none;line-height:1.1;margin:4px 0}
+.hero.ecrin .sous{color:var(--e-doux)!important;margin:6px 0 20px;font-size:17px;max-width:none}
+.hero.ecrin .actions{justify-content:flex-start}
+.hero.ecrin .ch2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.hero.ecrin .ch2 a{display:flex;flex-direction:column;gap:6px;padding:18px;border:1px solid var(--e-filet);text-decoration:none;background:rgba(6,18,42,.6)}
+.hero.ecrin .ch2 svg{width:38px;height:38px;fill:none;stroke:var(--e-or);stroke-width:2.4}
+.hero.ecrin .ch2 b{font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;color:var(--e-or)}.hero.ecrin .ch2 small{font-size:14px;color:var(--e-doux)}
+.hero.ecrin .met{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.hero.ecrin .met a{padding:8px 16px;border:1px solid rgba(226,177,91,.4);text-decoration:none;font-weight:700;font-size:14px;color:var(--e-texte)}
+@media(max-width:860px){.hero.ecrin .in{grid-template-columns:1fr;padding-top:34px;text-align:center}.hero.ecrin h1{text-align:center}.hero.ecrin .art{order:0}.hero.ecrin .art img{width:220px}.hero.ecrin .art::before{width:260px}.hero.ecrin .actions,.hero.ecrin .met{justify-content:center}.hero.ecrin .ch2{grid-template-columns:1fr}}
+
+/* lisibilité sur fond sombre */
+main .chapeau,main p.sous,main .hero .sous,main .hero p.sous{color:var(--e-doux)!important}
+main .hero.ecrin .sous{color:var(--e-doux)!important;font-weight:500!important;font-size:17px!important}
+.hero.ecrin .devise{text-align:left}
+@media(max-width:860px){.hero.ecrin .devise{text-align:center}}
+@media(max-width:600px){.barre .nom{font-size:20px!important}.barre{gap:8px!important}}
+
+/* chiffres alignés partout (la Cormorant a des chiffres bas par défaut) */
+body,body *{font-variant-numeric:lining-nums}
+/* pastilles numérotées des étapes */
+.etapes li::before,.garde li::before{font-family:Karla,system-ui,sans-serif!important;font-weight:800!important;font-size:14px!important;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;line-height:1;left:18px!important;top:18px!important;background:var(--e-or)!important;color:#081733!important}
+/* départements */
+.zones{display:flex!important;flex-wrap:wrap;justify-content:center;gap:8px!important}
+.zones span{background:transparent!important;border:1px solid rgba(226,177,91,.35)!important;border-radius:0!important;padding:6px 12px!important;min-height:0!important;font-family:Karla,system-ui,sans-serif!important;font-size:13px!important;color:var(--brume)!important;text-transform:none!important;letter-spacing:0!important}
+
+/* haut des pages intérieures : titre à gauche, texte aligné dessous */
+.pagetitre .lieu{color:var(--brume)!important}
+section:has(.pagetitre) > .dedans > .chapeau{text-align:left;margin-left:0!important}
+/* page Urgence : photo assombrie */
+#reflexes::after{content:"";position:absolute;inset:0;z-index:-1;height:auto!important;background:linear-gradient(90deg,rgba(8,23,51,.97) 0%,rgba(8,23,51,.93) 55%,rgba(8,23,51,.6) 100%)!important}
+@media(max-width:760px){#reflexes::after{height:100%!important;background:linear-gradient(180deg,rgba(8,23,51,.55) 0,rgba(8,23,51,.97) 85vw,#081733 100vw)!important}}
+#reflexes{background:transparent!important}
+.urgence-appel p{color:var(--e-texte)!important}.urgence-appel .num{color:var(--e-or)!important}
+
+/* page Installations : photo assombrie */
+#travaux{background:transparent!important}
+#travaux::after{content:"";position:absolute;inset:0;z-index:-1;height:auto!important;background:linear-gradient(90deg,rgba(8,23,51,.96) 0%,rgba(8,23,51,.9) 45%,rgba(8,23,51,.35) 100%)!important}
+@media(max-width:760px){#travaux::after{background:linear-gradient(180deg,rgba(8,23,51,.25) 0,rgba(8,23,51,.6) 70vw,#081733 92vw)!important}}
+.urgence-appel .acts a,.urgence-appel .num{font-family:Karla,system-ui,sans-serif!important}
