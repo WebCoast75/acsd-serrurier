@@ -45,11 +45,14 @@ footer p{color:var(--brume)!important}
 .fixe{background:var(--e-fond2)!important;border-top:1px solid var(--or-fonce)!important}
 .fixe a:nth-child(2){color:var(--e-or)!important}
 
-/* bandeau des 3 engagements (accueil) */
-.bandeau{background:var(--e-or)!important;border:0!important}
-.bandeau li{background:transparent!important;color:#081733!important;border-color:rgba(8,23,51,.25)!important}
-.bandeau li b{color:#081733!important;font-family:'Cormorant Garamond',Georgia,serif!important;font-size:1.4em}
-.bandeau li span{color:#081733!important}
+/* bandeau des 3 engagements (accueil) : 3 cartes dorées en forme de bouton */
+.bandeau{background:var(--e-fond)!important;border:0!important;padding:6px 0 34px}
+.bandeau ul{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px!important;max-width:1180px!important;padding:0 20px!important}
+.bandeau li{background:linear-gradient(180deg,#E9C976,#C99A35 55%,#A9801F)!important;border:2px solid #A9801F!important;border-radius:14px!important;padding:18px 18px 16px!important;box-shadow:0 10px 24px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.35);text-align:center;display:flex;flex-direction:column;gap:6px}
+.bandeau li:first-child{border-left:2px solid #A9801F!important}
+.bandeau li b{font-family:'Archivo',system-ui,sans-serif!important;font-weight:800!important;text-transform:uppercase;font-size:16px!important;line-height:1.15;letter-spacing:.01em;color:#0F1E3D!important}
+.bandeau li span{color:#2A2410!important;font-weight:700;font-size:14px!important;line-height:1.4}
+@media(max-width:759px){.bandeau ul{grid-template-columns:minmax(0,1fr)!important;gap:10px!important}.bandeau li{padding:14px 16px!important}}
 
 /* accueil : haut de page L'Écrin */
 .hero.ecrin{padding:0!important;text-align:left;border:0!important;background:radial-gradient(70% 90% at 75% 40%,#12305F 0%,#081733 70%)!important}
@@ -114,3 +117,4 @@ section:has(.pagetitre) > .dedans > .chapeau{text-align:left;margin-left:0!impor
 .realis figcaption span{color:#3A4560!important}
 .materiel figcaption,.materiel figcaption span,.materiel figcaption p{color:#D5DCEA!important}.materiel figcaption b{color:var(--e-or)!important}
 .onglets button:not([aria-selected=true]){border-color:rgba(226,177,91,.5)!important}
+@media(max-width:860px){.hero.ecrin .in{padding-bottom:26px!important}}
