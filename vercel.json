@@ -5,11 +5,33 @@
       "has": [
         {
           "type": "host",
+          "value": "acsd-serrurier.fr"
+        }
+      ],
+      "destination": "https://lacledorfevre.fr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "acsd-serrurier.fr"
+        }
+      ],
+      "destination": "https://lacledorfevre.fr/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "www.acsd-serrurier.fr"
         }
       ],
-      "destination": "https://acsd-serrurier.fr/",
-      "permanent": true
+      "destination": "https://lacledorfevre.fr/",
+      "statusCode": 301
     },
     {
       "source": "/:path*",
@@ -19,8 +41,30 @@
           "value": "www.acsd-serrurier.fr"
         }
       ],
-      "destination": "https://acsd-serrurier.fr/:path*",
-      "permanent": true
+      "destination": "https://lacledorfevre.fr/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.lacledorfevre.fr"
+        }
+      ],
+      "destination": "https://lacledorfevre.fr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.lacledorfevre.fr"
+        }
+      ],
+      "destination": "https://lacledorfevre.fr/:path*",
+      "statusCode": 301
     }
   ]
 }
