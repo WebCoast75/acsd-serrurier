@@ -101,6 +101,8 @@ section:has(.pagetitre) > .dedans > .chapeau{text-align:left;margin-left:0!impor
 .ecus::after{inset:0;-webkit-mask-image:url(img/cle-orfevre-icone.png);mask-image:url(img/cle-orfevre-icone.png)}
 .hero.ecrin .art::after{inset:0;margin:auto;z-index:2;width:min(100%,440px);aspect-ratio:640/638;height:auto;-webkit-mask-image:url(img/embleme.webp);mask-image:url(img/embleme.webp);animation-delay:.8s}
 @media(max-width:860px){.hero.ecrin .art::after{width:220px}}
+.hero.ecrin .num{width:fit-content;background:linear-gradient(105deg,#0B1F45 0%,#0B1F45 40%,#B9822F 46%,#FFF3D1 50%,#B9822F 54%,#0B1F45 60%,#0B1F45 100%);background-size:300% 100%;background-position:120% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:reflet 5s ease-in-out 1.8s infinite}
+@media(max-width:860px){.hero.ecrin .num{margin-left:auto;margin-right:auto}}
 .nom-h1{background:linear-gradient(105deg,#0B1F45 0%,#0B1F45 40%,#B9822F 46%,#FFF3D1 50%,#B9822F 54%,#0B1F45 60%,#0B1F45 100%);background-size:300% 100%;background-position:120% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:reflet 5s ease-in-out 1.4s infinite}
 @keyframes reflet{0%{background-position:120% 0}35%,100%{background-position:-20% 0}}
-@media (prefers-reduced-motion:reduce){.barre .nom,.nom-h1,.ecus::after,.hero.ecrin .art::after{animation:none}.barre .nom{background-position:50% 0}.nom-h1{background-position:0 0}.ecus::after,.hero.ecrin .art::after{opacity:0}}
+@media (prefers-reduced-motion:reduce){.barre .nom,.nom-h1,.hero.ecrin .num,.ecus::after,.hero.ecrin .art::after{animation:none}.barre .nom{background-position:50% 0}.nom-h1,.hero.ecrin .num{background-position:0 0}.ecus::after,.hero.ecrin .art::after{opacity:0}}
